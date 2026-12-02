@@ -1,7 +1,7 @@
 # ==================================
 # Base stage
 # ==================================
-FROM php:8.5-fpm as base
+FROM php:8.6-fpm as base
 WORKDIR "/application"
 
 # Set UTC timezone
